@@ -1,0 +1,34 @@
+# Parakeet: Bright greens over deep navy
+# For Omarchy 4.6. Built from a palette by jaimin (@jaimintf): #D0FEAD #FFC800 #58CC02 #1CB0F6 #0C2F6C
+
+mode = "dark"
+
+accent = "#58cc02"
+selection = "#0f586a"
+muted = "#56848f"
+
+background = "#0c2f6c"
+dark_background = "#072251"
+darker_background = "#04183d"
+lighter_background = "#1c4475"
+
+foreground = "#d0fead"
+dark_foreground = "#85b39d"
+light_foreground = "#dcffc3"
+bright_foreground = "#e8ffd7"
+
+red = "#dd9873"
+yellow = "#ffc800"
+orange = "#d2a064"
+green = "#58cc02"
+cyan = "#59bad3"
+blue = "#1cb0f6"
+magenta = "#c797d0"
+brown = "#bd9270"
+
+bright_red = "#f5ae88"
+bright_yellow = "#fee5a5"
+bright_green = "#70e336"
+bright_cyan = "#71d1ea"
+bright_blue = "#65c5fe"
+bright_magenta = "#deade7"
